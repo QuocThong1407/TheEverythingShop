@@ -1,0 +1,229 @@
+.header {
+    width: 100%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    background-color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header .header__upper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f5f5f5;
+    padding: 8px 120px;
+    font-size: 13px;
+    color: #555;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.header .header__upper .upper__right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header .header__upper .upper__right span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.header .header__middle {
+    display: flex;
+    align-items: center;
+    padding: 22px 120px 32px 120px;
+    background-color: #fff;
+}
+
+/* Responsive padding */
+@media (max-width: 1200px) {
+    .header .header__middle {
+        padding: 20px 60px 28px 60px;
+    }
+}
+
+@media (max-width: 992px) {
+    .header .header__middle {
+        padding: 16px 40px 20px 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header .header__middle {
+        padding: 12px 24px 16px 24px;
+    }
+}
+
+@media (max-width: 576px) {
+    .header .header__middle {
+        padding: 12px 16px;
+    }
+}
+
+.header .header__middle .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #008ecc;
+    text-decoration: none;
+}
+
+.header .header__middle .logo .logo-short {
+    display: none;
+}
+
+/* Show shorter logo on small screens */
+@media (max-width: 768px) {
+    .header .header__middle .logo {
+        font-size: 20px;
+    }
+    
+    .header .header__middle .logo .logo-full {
+        display: none;
+    }
+    
+    .header .header__middle .logo .logo-short {
+        display: inline;
+    }
+}
+
+.header .header__middle .ant-input-search-button {
+    background-color: #008ecc !important;
+    border-color: #008ecc !important;
+}
+.header .header__middle .ant-input-search-button:hover {
+    background-color: #0073b3 !important;
+}
+
+.header .header__middle .search-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.header .header__middle .middle__right {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Responsive actions */
+@media (max-width: 768px) {
+    .header .header__middle .middle__right {
+        justify-content: center;
+        gap: 16px;
+    }
+}
+
+@media (max-width: 576px) {
+    .header .header__middle .middle__right {
+        gap: 12px;
+    }
+    
+    /* Hide text labels on mobile, show only icons */
+    .header .header__middle .action-text {
+        display: none;
+    }
+    
+    .header .header__middle .action-divider {
+        display: none;
+    }
+    
+    .header-action-item .icon,
+    .user-menu-trigger .icon {
+        font-size: 20px;
+    }
+}
+
+.header-action-item,
+.user-menu-trigger {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 15px;
+    color: #333;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.header-action-item:hover,
+.user-menu-trigger:hover {
+    color: #008ecc;
+}
+
+.header-action-item .icon,
+.user-menu-trigger .icon {
+    font-size: 18px;
+}
+
+.user-menu-trigger {
+    cursor: pointer;
+}
+
+.icon {
+    color: #008ecc;
+}
+
+.header .header__lower {
+    display: flex;
+    align-items: center;
+    padding: 8px 120px;
+    background-color: #fff;
+    border-top: 1px solid #e8e8e8;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.search-suggestion-item {
+    display: flex;
+    align-items: center;
+    padding: 4px 0;
+}
+
+.search-suggestion-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.search-suggestion-info .product-name {
+    margin-bottom: 0 !important;
+    font-size: 18px;
+    color: #333;
+}
+
+.search-suggestion-info .product-price {
+    margin-bottom: 0 !important;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.ant-select-auto-complete .ant-input-search .ant-input {
+    border-radius: 6px 0 0 6px;
+}
+
+/* Responsive padding for lower header */
+@media (max-width: 1200px) {
+    .header .header__lower {
+        padding: 8px 60px;
+    }
+}
+
+@media (max-width: 992px) {
+    .header .header__lower {
+        padding: 8px 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header .header__lower {
+        padding: 8px 24px;
+    }
+}
+
+@media (max-width: 576px) {
+    .header .header__lower {
+        padding: 8px 16px;
+    }
+}
